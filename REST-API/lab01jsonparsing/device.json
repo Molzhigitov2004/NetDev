@@ -1,0 +1,28 @@
+{
+  "hostname": "R1",
+  "mgmt_ip": "192.168.192.12",
+  "restconf_enabled": false,
+  "location": "CML lab",
+  "interfaces": [
+    {
+      "name": "GigabitEthernet1",
+      "ip": "192.168.197.12",
+      "enabled": true
+    },
+    {
+      "name": "GigabitEthernet2",
+      "ip": "10.0.12.1",
+      "enabled": false
+    },
+    {
+      "name": "Loopback0",
+      "ip": "1.1.1.1",
+      "enabled": true
+    },
+    {
+      "name": "Loopback10",
+      "ip": "10.10.10.1",
+      "enable": true
+    }
+  ]
+}

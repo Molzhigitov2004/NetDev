@@ -1,0 +1,6 @@
+{
+	"hostname": "C8K1",
+	"enabled": true,
+	"vlans": [10, 20, 30],
+	"mgmt_ip": "192.168.197.12"
+}

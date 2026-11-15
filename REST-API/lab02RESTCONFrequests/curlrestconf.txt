@@ -1,0 +1,1 @@
+curl https://192.168.197.147/restconf/data/Cisco-IOS-XE-native:native/hostname -u admin:cisco -k -H Accept: application/yang-data+json
