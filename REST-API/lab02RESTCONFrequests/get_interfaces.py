@@ -3,8 +3,8 @@ import urllib3
 
 urllib3.disable_warnings()
 
-device_ip = "192.168.197.147"
-url = f"https://{device_ip}/restconf/data/ietf-interfaces:interfaces"
+device_ip = "192.168.197.149"
+url = f"https://{device_ip}/restconf/data/ietf-interfaces:interfaces/interface=GigabitEthernet2"
 headers = {"Accept": "application/yang-data+json"}
 auth = ("admin", "cisco")
 timeout = 10
