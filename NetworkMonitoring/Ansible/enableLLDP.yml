@@ -1,0 +1,10 @@
+---
+- name: Enable LLDP on all routers
+  hosts: ios_routers
+  gather_facts: false
+  tasks:
+    - name: Enable LLDP globally
+      cisco.ios.ios_lldp_global:
+        config:
+          enabled: true
+        state: merged

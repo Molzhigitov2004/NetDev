@@ -1,0 +1,6 @@
+---
+ansible_host: 192.168.197.11
+ansible_user: admin
+ansible_ssh_pass: cisco
+ansible_connection: network_cli #might be other stuff like netconf
+ansible_network_os: ios

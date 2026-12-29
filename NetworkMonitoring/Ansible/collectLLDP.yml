@@ -1,0 +1,13 @@
+---
+- name: collect LLDP output from all routers
+  hosts: ios_routers
+  gather_facts: false
+  tasks:
+    - name: Query for LLDP neighbors
+      cisco.ios.ios_command:
+        commands: show lldp neighbors
+      register: output
+    - name: Save the output, one file per device
+      ansible.builtin.copy:
+        content: "{{ output.stdout_lines }}"
+        dest: "./tmp/{{ inventory_hostname }}_lldp_output.txt"
